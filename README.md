@@ -1,8 +1,8 @@
 ### Breno Laurentino
 
-**Dev Backend Python · Automação · ADS @ FIAP**
+**Desenvolvedor Júnior · Soluções de IA e automação · ADS @ FIAP**
 
-São Paulo, Brasil
+Cajamar, SP
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-breno--laurentino-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/breno-laurentino/)
 [![Email](https://img.shields.io/badge/Email-brenolaurentino008@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:brenolaurentino008@gmail.com)
@@ -11,64 +11,38 @@ São Paulo, Brasil
 
 #### Sobre
 
-Construo sistemas backend em Python e automações que resolvem problemas reais de operação.
+Construo ferramentas de automação e de IA e coloco em uso de verdade. Parti de um problema que vi na manutenção de um centro de distribuição e entreguei um painel que os líderes usam nos 4 turnos. Hoje também faço sistemas para pequenos negócios, em dupla com um sócio (Betwobs), conversando com o cliente para entender o problema e entregando em etapas.
 
-Hoje trabalho na manutenção de um CD do Mercado Livre, onde identifiquei uma dor do time e entreguei um dashboard de monitoramento em tempo real — em uso diário pelos técnicos desde março/2026.
+Projeto, configuro, testo e corrijo; a IA escreve boa parte do código com a minha direção.
 
-Cursando Análise e Desenvolvimento de Sistemas na FIAP.  
-
-
----
-
-#### Stack
-
-**Principal**  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Automação & Dados**  
-![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![Apps Script](https://img.shields.io/badge/-Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Frontend (básico)**  
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Chart.js](https://img.shields.io/badge/-Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-**DevOps & Ferramentas**  
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+Cursando Análise e Desenvolvimento de Sistemas na FIAP (formatura em 07/2027). Procuro estágio ou vaga júnior em IA aplicada, automação e Python.
 
 ---
 
 #### Projetos em destaque
 
-**[Packing Machines Dashboard](https://github.com/Br3noox27/packing-machines-dashboard)** — Em produção  
-Sistema web de monitoramento em tempo real de manutenção de máquinas de embalagem, implantado na linha de produção de um CD do Mercado Livre. Em uso diário por técnicos em 4 turnos, monitorando 12 máquinas.  
-`HTML` `JavaScript` `Chart.js` `Apps Script` `Google Sheets`
+**[CV Analyzer](https://github.com/Br3noox27/cv-analyzer)**  
+API que lê o PDF de um currículo e passa por três avaliadores de IA (técnico, RH e um juiz), com frontend próprio.  
+`Python` `FastAPI` `PyMuPDF` `API da Anthropic`
 
-**[WhatsApp Appointment Automation](https://github.com/Br3noox27/WhatsApp-Appointment-Automation-)**  
-Automação Python para envio personalizado de mensagens de confirmação de consultas via WhatsApp Web. Substituiu um processo manual que consumia ~3h, passando para menos de 15 segundos por mensagem.  
-`Python` `Selenium` `Pandas`
+**[ML Promo Bot](https://github.com/Br3noox27/ml-promo-bot)**  
+Monitora ofertas do Mercado Livre, filtra desconto real pelo histórico de preço e publica com legenda gerada por IA no Telegram (WhatsApp opcional). Roda 24h em servidor, com Docker, PostgreSQL e Redis.  
+`Python` `Docker Compose` `PostgreSQL` `Redis` `API do Gemini`
 
----
-
-#### GitHub stats
-
-<a href="https://github.com/Br3noox27">
-  <img src="https://github-readme-stats.vercel.app/api?username=Br3noox27&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark&card_width=500" />
-</a>
+**[MCP Notas Server](https://github.com/Br3noox27/mcp-notas-server)**  
+Servidor MCP somente leitura que deixa a IA listar, ler e buscar nas minhas notas. Duas versões: local (Python) e na nuvem (Cloudflare Worker), com token, validação de nome de arquivo e teste das tentativas de fuga da pasta.  
+`Python` `TypeScript` `MCP` `Cloudflare Workers`
 
 ---
 
-#### No momento estou
+#### Em produção, com código privado
 
-- Reescrevendo o Packing Dashboard em **FastAPI + PostgreSQL** (v2 com stack de produção)
-- Aprofundando **testes com pytest** e deploy containerizado
-- Construindo portfólio para processo seletivo de estágio
+- **Painel de monitoramento de 12 embaladoras automáticas:** detecta paradas e é usado por cerca de 10 líderes nos 4 turnos, desde março/2026. O código fica privado por causa dos dados da operação. `Google Apps Script` `Google Sheets` `Chart.js`
+- **Sistemas para clientes da Betwobs:** automação de WhatsApp, catálogo, CRM e site para pequenos negócios. Código dos clientes, fora do GitHub.
+
+---
+
+#### Stack
+
+`Python` `FastAPI` `JavaScript` `TypeScript` `SQL` `PostgreSQL` `Redis` `Docker` `Git` `Playwright` `Apps Script` `Chart.js`  
+IA: API da Anthropic, API do Gemini, agentes, MCP.
